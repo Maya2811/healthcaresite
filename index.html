@@ -3,34 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Maya Health — Care that knows you</title>
-  <meta name="description" content="Maya Health offers primary care, virtual visits, and specialist coordination with a care team that knows you by name." />
+  <title>Ivy Consulting — Know exactly what to fix in your college application</title>
+  <meta name="description" content="Built by Ivy League students. Our AI reviews your college application and tells you, line by line, where you're falling short and exactly what to change." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
   <header class="site-header">
     <nav class="container nav" aria-label="Main">
-      <a href="#" class="logo" aria-label="Maya Health home">
+      <a href="index.html" class="logo" aria-label="Ivy Consulting home">
         <span class="logo-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8.3 5.7-14 14-14 0 8.3-5.7 14-14 14z"/><path d="M5 19l8-8"/></svg>
         </span>
-        Maya Health
+        Ivy Consulting
       </a>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#services">Services</a></li>
+        <li><a href="#review">What we review</a></li>
         <li><a href="#how">How it works</a></li>
-        <li><a href="#team">Our team</a></li>
+        <li><a href="#about">About us</a></li>
         <li><a href="gallery.html">Gallery</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="#contact">Contact</a></li>
       </ul>
       <div class="nav-cta">
-        <a href="#contact" class="btn btn-ghost">Patient login</a>
-        <a href="#contact" class="btn btn-primary">Book a visit</a>
+        <a href="#contact" class="btn btn-ghost">Sign in</a>
+        <a href="#contact" class="btn btn-primary">Get my review</a>
         <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -43,100 +42,105 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Primary care, reimagined</span>
-          <h1>Healthcare that <em>knows you</em> by name.</h1>
-          <p class="lead">Maya Health pairs you with a dedicated care team for same‑day visits, virtual check‑ins, and specialist coordination — all in one place.</p>
+          <span class="eyebrow">Built by Ivy League students</span>
+          <h1>Admissions isn't a mystery. <em>It's a pattern.</em></h1>
+          <p class="lead">We studied what admissions officers look for and trained an AI on it. Upload your application and it tells you exactly where you're falling short and what to change, down to the sentence.</p>
           <div class="hero-actions">
             <a href="#contact" class="btn btn-primary">
-              Book your first visit
+              Get my application review
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <a href="#services" class="btn btn-ghost">Explore services</a>
+            <a href="#compare" class="btn btn-ghost">See sample feedback</a>
           </div>
           <div class="hero-proof">
             <div>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-              Most major insurance accepted
+              Every section reviewed
             </div>
             <div>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-              Same‑day appointments
+              Specific fixes, not vague advice
             </div>
           </div>
         </div>
 
         <div class="hero-visual" aria-hidden="true">
           <div class="hero-blob"></div>
-          <div class="appt-card">
+          <div class="report-card">
             <header>
-              <strong>Your next visit</strong>
-              <span class="pill">Video or in‑person</span>
+              <strong>Your application report</strong>
+              <span class="pill">Sample</span>
             </header>
-            <div class="doctor">
-              <div class="avatar" style="background:#0f5c52">AR</div>
+            <div class="score">
+              <div class="score-ring"><span>72</span></div>
               <div>
-                <strong>Dr. Amara Reyes</strong>
-                <small>Family Medicine · Your primary doctor</small>
+                <strong>Application strength</strong>
+                <small>3 high-impact fixes found</small>
               </div>
             </div>
-            <div class="slots">
-              <div class="slot">9:00</div>
-              <div class="slot active">10:30</div>
-              <div class="slot">1:15</div>
-              <div class="slot">2:45</div>
-              <div class="slot">4:00</div>
-              <div class="slot">5:30</div>
-            </div>
-            <span class="btn btn-primary">Confirm 10:30 AM</span>
+            <ul class="findings">
+              <li class="finding">
+                <b><span class="tag tag-fix">Fix</span>Personal essay, ¶3</b>
+                You summarize the robotics award in 41 words but never show a decision you made. Replace it with one moment from regionals.
+              </li>
+              <li class="finding">
+                <b><span class="tag tag-improve">Improve</span>Activities list</b>
+                4 of 10 entries open with "Member of." Lead with the result, e.g. "Rebuilt club budget, raised $2.4k."
+              </li>
+              <li class="finding">
+                <b><span class="tag tag-strong">Strong</span>Course rigor</b>
+                Your math and science sequence clearly supports your intended engineering major.
+              </li>
+            </ul>
           </div>
           <div class="float-badge">
             <span class="dot">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.5-9.3C1.1 8.3 3.4 5 6.8 5c2 0 3.4 1.1 4.2 2.4h2C13.8 6.1 15.2 5 17.2 5c3.4 0 5.7 3.3 4.3 6.7C19.5 16.4 12 21 12 21z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
             </span>
-            <div><strong>Care team</strong><br><span style="color:var(--ink-soft)">replies within 2 hrs</span></div>
+            <div><strong>Line-by-line</strong><br><span style="color:var(--ink-soft)">edits you can act on today</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Services -->
-    <section class="services" id="services">
+    <!-- What we review -->
+    <section class="services" id="review">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">What we offer</span>
-          <h2>Everything you need, under one roof.</h2>
-          <p class="lead">From annual physicals to managing a chronic condition, your Maya Health team handles the full picture.</p>
+          <span class="eyebrow">What we review</span>
+          <h2>Every part of your application, under the microscope.</h2>
+          <p class="lead">Our AI checks each section against the patterns that show up in strong applications, then tells you precisely what's missing.</p>
         </div>
         <div class="card-grid">
           <article class="service-card">
-            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></div>
-            <h3>Primary care</h3>
-            <p>Annual physicals, sick visits, and preventive screenings with a doctor who knows your history.</p>
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+            <h3>Personal essay</h3>
+            <p>Paragraph-level notes on your hook, structure, and voice, plus the exact sentences that read as generic and why.</p>
           </article>
           <article class="service-card">
-            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></div>
-            <h3>Virtual visits</h3>
-            <p>See a clinician by video from home — evenings and weekends included, usually within the hour.</p>
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+            <h3>Supplemental essays</h3>
+            <p>Flags "Why us" answers that could be about any school, and shows where to add specific programs, classes, or people.</p>
           </article>
           <article class="service-card">
-            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
-            <h3>Chronic care</h3>
-            <p>Ongoing support for diabetes, hypertension, asthma, and more, with check‑ins between visits.</p>
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></div>
+            <h3>Activities list</h3>
+            <p>Rewrites weak descriptions to lead with impact, and spots activities that dilute your story instead of strengthening it.</p>
           </article>
           <article class="service-card">
-            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 3 6.5V18h8v-2.5c1-1.5 3-3.5 3-6.5a7 7 0 0 0-7-7z"/><path d="M9 22h6"/></svg></div>
-            <h3>Mental health</h3>
-            <p>Therapy and psychiatry integrated with your primary care, so nothing falls through the cracks.</p>
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+            <h3>Academics &amp; rigor</h3>
+            <p>Checks whether your course load and grades back up your intended major, and where the gaps are.</p>
           </article>
           <article class="service-card">
-            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.5L4.5 19A2 2 0 0 0 6.2 22h11.6a2 2 0 0 0 1.7-3L14 9.5V2"/><path d="M8.5 2h7M7 16h10"/></svg></div>
-            <h3>Labs &amp; diagnostics</h3>
-            <p>On‑site blood work and imaging referrals, with results explained in plain language in your app.</p>
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+            <h3>Your "spike"</h3>
+            <p>Finds the through-line across your essays, activities, and awards, and tells you if it's coming across clearly.</p>
           </article>
           <article class="service-card">
-            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
-            <h3>Specialist coordination</h3>
-            <p>We find the right specialist, share your records, and follow up — so you never repeat your story.</p>
+            <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
+            <h3>School list strategy</h3>
+            <p>Shows how your profile lines up with each school on your list so you can balance reaches, targets, and likelies.</p>
           </article>
         </div>
       </div>
@@ -147,129 +151,132 @@
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">How it works</span>
-          <h2>Getting care shouldn't be the hard part.</h2>
+          <h2>From "is this good enough?" to a clear plan.</h2>
         </div>
         <div class="steps">
           <div class="step">
-            <h3>Join in minutes</h3>
-            <p>Sign up online, add your insurance, and tell us a little about your health goals.</p>
+            <h3>Upload your application</h3>
+            <p>Add your essays, activities list, grades, and the schools you're applying to. Drafts are welcome.</p>
           </div>
           <div class="step">
-            <h3>Meet your care team</h3>
-            <p>Get matched with a primary doctor, nurse, and care coordinator who stay with you over time.</p>
+            <h3>Our AI benchmarks it</h3>
+            <p>It compares every section to what admissions readers look for and scores where you stand.</p>
           </div>
           <div class="step">
-            <h3>Get care your way</h3>
-            <p>Book in‑person or video visits, message your team, and refill prescriptions from the app.</p>
+            <h3>Get your action plan</h3>
+            <p>A prioritized list of exact changes: which sentence, which activity, which gap, and what to do instead.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Stats -->
-    <section class="stats" aria-label="Maya Health at a glance">
+    <!-- Highlights -->
+    <section class="stats" aria-label="Ivy Consulting at a glance">
       <div class="container stats-grid">
-        <div class="stat"><strong>24/7</strong><span>Virtual care access</span></div>
-        <div class="stat"><strong>&lt; 2 hrs</strong><span>Typical message reply</span></div>
-        <div class="stat"><strong>Same day</strong><span>Sick visit availability</span></div>
-        <div class="stat"><strong>1 team</strong><span>That follows your care</span></div>
+        <div class="stat"><strong>Line-by-line</strong><span>Feedback on every sentence</span></div>
+        <div class="stat"><strong>6 sections</strong><span>Reviewed in every report</span></div>
+        <div class="stat"><strong>24/7</strong><span>Upload a new draft anytime</span></div>
+        <div class="stat"><strong>Ivy-built</strong><span>By students who've been through it</span></div>
       </div>
     </section>
 
-    <!-- Team -->
-    <section id="team">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Our clinicians</span>
-          <h2>Meet some of the team.</h2>
-          <p class="lead" style="margin-inline:auto">Board‑certified clinicians who take the time to listen.</p>
-        </div>
-        <div class="team-grid">
-          <div class="team-card">
-            <div class="avatar" style="background:#0f5c52">AR</div>
-            <h3>Dr. Amara Reyes</h3>
-            <p>Family Medicine</p>
-          </div>
-          <div class="team-card">
-            <div class="avatar" style="background:#e07a5f">JO</div>
-            <h3>Dr. James Okafor</h3>
-            <p>Internal Medicine</p>
-          </div>
-          <div class="team-card">
-            <div class="avatar" style="background:#3d7ea6">LC</div>
-            <h3>Dr. Lena Chen</h3>
-            <p>Psychiatry</p>
-          </div>
-          <div class="team-card">
-            <div class="avatar" style="background:#8a6d3b">SP</div>
-            <h3>Sofia Patel, NP</h3>
-            <p>Women's Health</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="testimonials">
+    <!-- Generic vs specific -->
+    <section class="compare" id="compare">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Patient stories</span>
-          <h2>What our patients say.</h2>
+          <span class="eyebrow">Hyper-specific feedback</span>
+          <h2>Not "make it more personal." Exactly what to change.</h2>
+          <p class="lead">Most advice stops at the obvious. Ours points to the line, says what's wrong, and gives you the fix.</p>
         </div>
-        <div class="quote-grid">
-          <blockquote>
-            <div>
-              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-              <p>"For the first time, I have a doctor who actually remembers me. Booking takes thirty seconds."</p>
+        <div class="compare-table">
+          <div class="compare-head" aria-hidden="true">
+            <span>Typical advice</span>
+            <span>Ivy Consulting</span>
+          </div>
+          <div class="compare-row">
+            <div class="generic"><p>"Your essay should show more of who you are."</p></div>
+            <div class="specific">
+              <small>Personal essay · Opening</small>
+              <p>Your first 3 sentences describe the hospital setting. Readers decide in the opening lines. Start with the moment you realized you'd misread the patient chart, then explain the setting.</p>
             </div>
-            <footer>— Priya, patient since 2024</footer>
-          </blockquote>
-          <blockquote>
-            <div>
-              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-              <p>"Managing my diabetes used to feel lonely. Now my care team checks in and I feel supported."</p>
+          </div>
+          <div class="compare-row">
+            <div class="generic"><p>"Make your 'Why us' essay more specific."</p></div>
+            <div class="specific">
+              <small>Supplemental · "Why this college"</small>
+              <p>Swap in another school's name and nothing else changes. You mention "great professors" and "a vibrant community" but no real program. Name the undergraduate research program you'd join and the lab that matches your water-filtration project.</p>
             </div>
-            <footer>— Marcus, patient since 2023</footer>
-          </blockquote>
-          <blockquote>
-            <div>
-              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-              <p>"A video visit at 9pm when my son had a fever — and a prescription at the pharmacy by morning."</p>
+          </div>
+          <div class="compare-row">
+            <div class="generic"><p>"Highlight your leadership."</p></div>
+            <div class="specific">
+              <small>Activities · Entry 2 of 10</small>
+              <p>"President, Debate Club" uses 22 of 150 characters. Add scale and outcome: "Grew team from 8 to 31; first state qualifier in school history; ran weekly novice training."</p>
             </div>
-            <footer>— Elena, parent of two</footer>
-          </blockquote>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">About us</span>
+          <h2>We got in. Now we're showing how.</h2>
+          <p class="lead">Ivy Consulting was started by a group of Ivy League students who noticed the same thing: admissions felt like a black box, and the best guidance went to the students who could afford private counselors.</p>
+          <p>So we studied it. We broke down what admissions readers consistently reward in essays, activities, and academics, and trained an AI on those patterns. The result is feedback that's as specific as a top counselor's, available to anyone with a draft.</p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:0.5rem">Start your review</a>
+        </div>
+        <ul class="principles">
+          <li>
+            <strong>Standardize the game</strong>
+            <span>Everyone deserves to know the rules, not just students with insider access.</span>
+          </li>
+          <li>
+            <strong>Specific beats vague</strong>
+            <span>Every note points to a line, a gap, or an entry, and tells you what to do about it.</span>
+          </li>
+          <li>
+            <strong>Your voice, your work</strong>
+            <span>We tell you what to change. You do the writing, so your application still sounds like you.</span>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq">
+    <section id="faq" class="services">
       <div class="container faq-wrap">
         <div>
           <span class="eyebrow">FAQ</span>
           <h2>Questions, answered.</h2>
-          <p class="lead">Can't find what you're looking for? <a href="#contact">Reach out</a> and we'll get back to you.</p>
+          <p class="lead">Still unsure? <a href="#contact">Send us a message</a> and a member of our team will reply.</p>
         </div>
         <div>
           <details open>
-            <summary>Do you accept my insurance?</summary>
-            <p>We work with most major insurance plans. Share your plan details when you sign up and we'll confirm your coverage before your first visit.</p>
+            <summary>Does the AI write my essays for me?</summary>
+            <p>No. It tells you where your writing falls short and what to change, but you do the writing. Admissions readers want your voice, and many schools prohibit submitting AI-written essays.</p>
           </details>
           <details>
-            <summary>Can I see a doctor the same day?</summary>
-            <p>Yes. We hold same‑day slots for sick visits every day, and virtual visits are often available within the hour.</p>
+            <summary>Can you guarantee I'll get in?</summary>
+            <p>No one honestly can. Admissions decisions depend on many factors outside your application. What we can do is make sure every part of your application is as strong as it can be.</p>
           </details>
           <details>
-            <summary>What if I need a specialist?</summary>
-            <p>Your care coordinator will find an in‑network specialist, send over your records, and make sure the results come back to your primary doctor.</p>
+            <summary>Is this only for Ivy League applicants?</summary>
+            <p>No. The feedback is useful for any selective college. Tell us which schools you're targeting and the review adjusts to them.</p>
           </details>
           <details>
-            <summary>Is my health information secure?</summary>
-            <p>Your records are encrypted and only shared with clinicians involved in your care. You can view and download your records at any time.</p>
+            <summary>How is this different from a private counselor?</summary>
+            <p>You get the same kind of line-level feedback, but instantly and for any draft, as many times as you need, at a fraction of the cost.</p>
           </details>
           <details>
-            <summary>Do you see children?</summary>
-            <p>Yes — our family medicine clinicians care for patients of all ages, so the whole family can share one team.</p>
+            <summary>What happens to my essays and data?</summary>
+            <p>Your materials are used only to generate your review. We never share or sell your essays, and you can delete your data at any time.</p>
+          </details>
+          <details>
+            <summary>Are you affiliated with any university?</summary>
+            <p>No. Ivy Consulting is an independent company founded by students. We are not affiliated with or endorsed by any college or university.</p>
           </details>
         </div>
       </div>
@@ -281,25 +288,25 @@
         <div class="contact-box">
           <div class="contact-info">
             <span class="eyebrow">Get started</span>
-            <h2>Book your first visit.</h2>
-            <p class="lead">Tell us a bit about what you need and a care coordinator will reach out to schedule your appointment.</p>
+            <h2>Find out exactly what to fix.</h2>
+            <p class="lead">Tell us where you are in the process and we'll get your application review started.</p>
             <ul>
               <li>
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-                (555) 010‑2400
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                hello@ivyconsulting.example
               </li>
               <li>
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-                hello@mayahealth.example
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                Drafts welcome, at any stage
               </li>
               <li>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                Mon–Fri 7am–8pm · Sat–Sun 9am–5pm
+                Upload new versions anytime
               </li>
             </ul>
           </div>
 
-          <form id="booking-form" novalidate>
+          <form id="review-form" novalidate>
             <div class="field-row">
               <div>
                 <label for="name">Full name</label>
@@ -312,27 +319,36 @@
             </div>
             <div class="field-row">
               <div>
-                <label for="phone">Phone</label>
-                <input id="phone" name="phone" type="tel" autocomplete="tel" />
+                <label for="grade">Current grade</label>
+                <select id="grade" name="grade">
+                  <option>12th grade (applying this cycle)</option>
+                  <option>11th grade</option>
+                  <option>10th grade or earlier</option>
+                  <option>Transfer applicant</option>
+                  <option>Parent or counselor</option>
+                </select>
               </div>
               <div>
-                <label for="visit">Visit type</label>
-                <select id="visit" name="visit">
-                  <option>New patient visit</option>
-                  <option>Sick visit</option>
-                  <option>Annual physical</option>
-                  <option>Virtual visit</option>
-                  <option>Mental health</option>
+                <label for="focus">Review first</label>
+                <select id="focus" name="focus">
+                  <option>Full application</option>
+                  <option>Personal essay</option>
+                  <option>Supplemental essays</option>
+                  <option>Activities list</option>
+                  <option>School list strategy</option>
                 </select>
               </div>
             </div>
             <div>
-              <label for="message">How can we help?</label>
-              <textarea id="message" name="message" placeholder="Please don't include detailed medical information here."></textarea>
+              <label for="schools">Target schools</label>
+              <input id="schools" name="schools" type="text" placeholder="e.g. 3–5 schools you're most focused on" />
             </div>
-            <button type="submit" class="btn btn-primary">Request appointment</button>
-            <p class="form-success" id="form-success" role="status" aria-live="polite">Thanks! A care coordinator will be in touch within one business day.</p>
-            <p class="form-note">If this is a medical emergency, call 911 or go to the nearest emergency room.</p>
+            <div>
+              <label for="message">Anything we should know?</label>
+              <textarea id="message" name="message" placeholder="Deadlines, intended major, what you're most worried about…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Request my review</button>
+            <p class="form-success" id="form-success" role="status" aria-live="polite">Thanks! We'll email you within one business day with next steps.</p>
           </form>
         </div>
       </div>
@@ -343,31 +359,30 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="#" class="logo">
+          <a href="index.html" class="logo">
             <span class="logo-mark" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8.3 5.7-14 14-14 0 8.3-5.7 14-14 14z"/><path d="M5 19l8-8"/></svg>
             </span>
-            Maya Health
+            Ivy Consulting
           </a>
-          <p>Personal, connected primary care for every stage of life.</p>
+          <p>AI-powered college application reviews, built by Ivy League students.</p>
         </div>
         <div>
-          <h4>Care</h4>
+          <h4>Reviews</h4>
           <ul>
-            <li><a href="#services">Primary care</a></li>
-            <li><a href="#services">Virtual visits</a></li>
-            <li><a href="#services">Mental health</a></li>
-            <li><a href="#services">Chronic care</a></li>
+            <li><a href="#review">Personal essay</a></li>
+            <li><a href="#review">Supplemental essays</a></li>
+            <li><a href="#review">Activities list</a></li>
+            <li><a href="#review">School list strategy</a></li>
           </ul>
         </div>
         <div>
           <h4>Company</h4>
           <ul>
-            <li><a href="#team">Our team</a></li>
+            <li><a href="#about">About us</a></li>
             <li><a href="#how">How it works</a></li>
             <li><a href="gallery.html">Gallery</a></li>
             <li><a href="#faq">FAQ</a></li>
-            <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
         <div>
@@ -375,14 +390,13 @@
           <ul>
             <li><a href="#">Privacy policy</a></li>
             <li><a href="#">Terms of use</a></li>
-            <li><a href="#">Notice of privacy practices</a></li>
             <li><a href="#">Accessibility</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Maya Health. All rights reserved.</span>
-        <span class="emergency">In an emergency, call 911.</span>
+        <span>© <span id="year">2026</span> Ivy Consulting. All rights reserved.</span>
+        <span class="disclaimer">Not affiliated with any college or university.</span>
       </div>
     </div>
   </footer>
@@ -402,8 +416,8 @@
       }
     });
 
-    // Static form: validate and show a confirmation (no backend)
-    const form = document.getElementById('booking-form');
+    // Static form: validate and show a confirmation (no backend yet)
+    const form = document.getElementById('review-form');
     const success = document.getElementById('form-success');
     form.addEventListener('submit', (e) => {
       e.preventDefault();
